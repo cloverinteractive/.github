@@ -1,0 +1,6 @@
+{
+  "name": "Node.js checks",
+  "description": "Lint, build and test a Node.js project on every pull request.",
+  "categories": ["JavaScript", "TypeScript"],
+  "filePatterns": ["package.json$"]
+}
