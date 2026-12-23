@@ -37,4 +37,4 @@ Creamos sitios web y software a la medida para pequeñas y medianas empresas, or
 
 ## Open source
 
-We share some of our tools here, such as our [dotfiles](https://github.com/cloverinteractive/dotfiles).
+We share some of our tools here: [docplan](https://github.com/cloverinteractive/docplan), which helps AI coding agents find what they need in a project's documentation, and our [dotfiles](https://github.com/cloverinteractive/dotfiles).
